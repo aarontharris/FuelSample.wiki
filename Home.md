@@ -3,7 +3,11 @@
 ## Philosophy
 All injections are done lazy, instance construction is only performed if the injection is actually used; this greatly benefits code that uses injectables under programmatic conditions (like we all do).
 
+Fuel can coexist with other Dependency Injetion Frameworks such as Dagger as it does NOT rely on javax @Inject.  This ideal for Android Library projects that need DI but don't want to force the Application code to use a specific DI framework.
+
 Highly configurable and extremely simple integration.
+
+Supports Application, Activity, Fragment and Object Scoping of Injections & Singletons.
 
 Roboguice-like usage.
 
